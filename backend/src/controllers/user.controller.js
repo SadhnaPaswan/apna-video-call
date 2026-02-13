@@ -1,6 +1,8 @@
 import httpStatus from "http-status";
 import { User } from "../models/user.model.js";
-import bcrypt, { hash } from "bcrypt"
+// import bcrypt, { hash } from "bcrypt"
+import bcrypt from "bcryptjs"; // ✅ correct
+
 
 import crypto from "crypto"
 import { Meeting } from "../models/meeting.model.js";
